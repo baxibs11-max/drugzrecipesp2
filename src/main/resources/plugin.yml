@@ -1,0 +1,13 @@
+name: drugzrecipes
+version: 1.0.0
+main: hu.drugz.recipes.DrugzRecipes
+api-version: '1.21'
+description: Craftolhato netherite cuccok (mindegyikbol csak egy) es /recipe GUI
+commands:
+  recipe:
+    description: Megnyitja a receptek menujet
+    usage: /recipe
+permissions:
+  drugzrecipes.restore:
+    description: Visszaallit egy netherite cuccot, hogy ujra lehessen craftolni
+    default: op
